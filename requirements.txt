@@ -1,0 +1,11 @@
+# requirements.txt
+
+# This is the core package for the agent starter pack
+agent-starter-pack
+
+# The main library for interacting with Vertex AI, which you are using.
+# Pinning to a recent major version is good practice.
+google-cloud-aiplatform>=1.109.0
+
+# The specific library required by your agent.py script for monitoring.
+google-cloud-monitoring
